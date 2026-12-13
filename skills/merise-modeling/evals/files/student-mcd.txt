@@ -1,0 +1,17 @@
+MCD rendu par un étudiant (TP gestion de stages)
+
+Entités :
+- ETUDIANT (numEtudiant, nom, prenom, classe)
+- ENTREPRISE (siret, nom, ville, nbStagiaires)
+- STAGE (numStage, dateDebut, dateFin, numEtudiant, siret)
+- TUTEUR (nom, telephone)
+
+Associations :
+- EFFECTUER entre ETUDIANT et STAGE : ETUDIANT 1 ; STAGE 0,n
+- ACCUEILLIR entre ENTREPRISE et STAGE : ENTREPRISE 0,n ; STAGE 1,1
+- ENCADRER entre TUTEUR et STAGE : TUTEUR 0,n ; STAGE 1,1
+
+Règles données dans l'énoncé :
+- un étudiant effectue 0, 1 ou plusieurs stages au cours de sa formation ;
+- un stage est effectué par un seul étudiant, dans une seule entreprise ;
+- chaque stage est suivi par un tuteur de l'entreprise.

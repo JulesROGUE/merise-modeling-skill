@@ -1,0 +1,22 @@
+{
+  "name": "merise-modeling",
+  "description": "Design and review relational databases with the Merise method: business rules, MCD, MLD, SQL (MySQL, PostgreSQL, SQLite), Mermaid diagram and SQL reverse engineering.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jules ROGUE",
+    "url": "https://github.com/JulesROGUE"
+  },
+  "homepage": "https://github.com/JulesROGUE/merise-modeling-skill",
+  "repository": "https://github.com/JulesROGUE/merise-modeling-skill",
+  "license": "MIT",
+  "keywords": [
+    "merise",
+    "mcd",
+    "mld",
+    "sql",
+    "database",
+    "data-modeling",
+    "bts-sio"
+  ],
+  "icon": "docs/icon.png"
+}

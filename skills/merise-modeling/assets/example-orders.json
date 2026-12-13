@@ -1,0 +1,19 @@
+{
+  "title": "Gestion des commandes",
+  "entities": [
+    {"name": "CLIENT", "id": ["numClient"],
+     "attributes": ["numClient:AUTO", "nomClient:VARCHAR(50)!", "prenomClient:VARCHAR(50)",
+                    {"name": "emailClient", "type": "VARCHAR(100)", "required": true, "unique": true}]},
+    {"name": "COMMANDE", "id": ["numCommande"],
+     "attributes": ["numCommande:AUTO", "dateCommande:DATE!"]},
+    {"name": "PRODUIT", "id": ["refProduit"],
+     "attributes": ["refProduit:VARCHAR(10)", "libelleProduit:VARCHAR(80)!", "prixUnitaire:DECIMAL(10,2)!"]},
+    {"name": "CATEGORIE", "id": ["codeCategorie"],
+     "attributes": ["codeCategorie:CHAR(3)", "libelleCategorie:VARCHAR(50)!"]}
+  ],
+  "associations": [
+    {"name": "PASSER", "legs": [["CLIENT", "0,n"], ["COMMANDE", "1,1"]]},
+    {"name": "CONTENIR", "legs": [["COMMANDE", "1,n"], ["PRODUIT", "0,n"]], "attributes": ["quantite:INT!"]},
+    {"name": "APPARTENIR", "legs": [["PRODUIT", "1,1"], ["CATEGORIE", "0,n"]]}
+  ]
+}

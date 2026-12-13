@@ -1,0 +1,24 @@
+{
+  "title": "Chaine d'hotels",
+  "entities": [
+    {"name": "HOTEL", "id": ["numHotel"],
+     "attributes": ["numHotel:AUTO", "nomHotel:VARCHAR(80)!", "villeHotel:VARCHAR(80)!"]},
+    {"name": "CHAMBRE", "id": ["numChambre"],
+     "attributes": ["numChambre:SMALLINT", "capacite:SMALLINT!"]},
+    {"name": "EMPLOYE", "id": ["matricule"],
+     "attributes": ["matricule:CHAR(6)", "nomEmploye:VARCHAR(50)!"]},
+    {"name": "CLIENT", "id": ["numClient"],
+     "attributes": ["numClient:AUTO", "nomClient:VARCHAR(50)!"]},
+    {"name": "JOUR", "id": ["dateJour"],
+     "attributes": ["dateJour:DATE"]}
+  ],
+  "associations": [
+    {"name": "COMPORTER",
+     "legs": [{"entity": "HOTEL", "card": "1,n"}, {"entity": "CHAMBRE", "card": "1,1", "identifying": true}]},
+    {"name": "TRAVAILLER", "legs": [["EMPLOYE", "1,1"], ["HOTEL", "1,n"]]},
+    {"name": "ENCADRER",
+     "legs": [{"entity": "EMPLOYE", "card": "0,1"}, {"entity": "EMPLOYE", "card": "0,n", "role": "chef"}]},
+    {"name": "RESERVER", "legs": [["CLIENT", "0,n"], ["CHAMBRE", "0,n"], ["JOUR", "0,n"]],
+     "attributes": ["nbNuits:SMALLINT!"]}
+  ]
+}

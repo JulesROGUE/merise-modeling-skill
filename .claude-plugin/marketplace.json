@@ -1,0 +1,17 @@
+{
+  "name": "merise-modeling-skill",
+  "description": "Merise database modeling skill: MCD, MLD, SQL and reverse engineering",
+  "owner": {
+    "name": "Jules ROGUE",
+    "url": "https://github.com/JulesROGUE"
+  },
+  "plugins": [
+    {
+      "name": "merise-modeling",
+      "source": "./",
+      "description": "Design and review relational databases with the Merise method: business rules, MCD, MLD, SQL (MySQL, PostgreSQL, SQLite), Mermaid diagram and SQL reverse engineering.",
+      "category": "development",
+      "tags": ["merise", "database", "sql", "mcd", "mld", "education"]
+    }
+  ]
+}
